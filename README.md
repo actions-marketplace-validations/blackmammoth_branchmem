@@ -145,16 +145,7 @@ It's on the [Marketplace](https://marketplace.visualstudio.com/items?itemName=bl
 code --install-extension blackmammoth.branchmem
 ```
 
-<details>
-<summary>Cursor, Windsurf and VSCodium don't use that Marketplace. For those, build the file yourself</summary>
-
-```sh
-cd editors/vscode
-npm install && npm run package
-cursor --install-extension branchmem-*.vsix
-```
-
-</details>
+Cursor, Windsurf and VSCodium get it from [Open VSX](https://open-vsx.org/extension/blackmammoth/branchmem). Search for "Branch Memory" in the extensions panel there.
 
 ## The file
 
